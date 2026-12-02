@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://github.com/Isumi526"><img src="https://img.shields.io/badge/GitHub-Isumi526-181717?style=flat-square&logo=github"></a>
   <img src="https://img.shields.io/badge/Location-Osaka,%20JP-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work%20(2026.10〜)-success?style=flat-square">
   <img src="https://img.shields.io/badge/Remote-OK-green?style=flat-square">
 </p>
 
@@ -43,26 +42,6 @@ ver1 は約1ヶ月で運用開始まで到達しました。
 - **AI を道具ではなく基盤にすること** — 下記 cc-pipeline のとおり、
   レビューと承認の設計まで含めて開発プロセスに組み込んでいます
 - **非エンジニアに伝えること** — 研修講師3年と営業7年。技術を知らない相手への説明が得意です
-
----
-
-## 💼 Open to Work
-
-**2026年10月〜、新しいポジションを探しています。**
-
-| 項目 | 内容 |
-|---|---|
-| 稼働開始 | 2026年10月〜 |
-| 形態 | 正社員 / 業務委託 いずれも検討します |
-| 勤務地 | フルリモート ＞ リモート中心 ＞ 大阪 ＞ 東京（内容次第で東京も可） |
-| ポジション | Forward Deployed Engineer / フルスタックエンジニア / テックリード候補 |
-| 関心のある領域 | AI・LLM を組み込んだプロダクト開発、業務ドメインの深いSaaS、上流から入れる開発 |
-
-**探している環境**
-
-- 要件定義・上流工程から関与できること
-- **チームで開発する環境であること** — これまでほぼ全ての案件をエンジニア1名体制で
-  担当してきたため、ここは実務でしか埋まらないと考えています
 
 ---
 
